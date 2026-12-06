@@ -1,0 +1,36 @@
+erDiagram
+  LOREM ||--o{ IPSUM : dolor
+  IPSUM ||--|{ DOLOR : sit
+  DOLOR }o--|| AMET : consectetur
+  AMET ||--o{ ELIT : adipiscing
+  ELIT }|--|{ TEMPOR : eiusmod
+  LOREM {
+    string lorem
+    string ipsum
+    int dolor
+  }
+  IPSUM {
+    string sit
+    string amet
+    int consectetur
+  }
+  DOLOR {
+    string adipiscing
+    string elit
+    int tempor
+  }
+  AMET {
+    string incididunt
+    string labore
+    int dolore
+  }
+  ELIT {
+    string magna
+    string aliqua
+    int veniam
+  }
+  TEMPOR {
+    string nostrud
+    string ullamco
+    int laboris
+  }

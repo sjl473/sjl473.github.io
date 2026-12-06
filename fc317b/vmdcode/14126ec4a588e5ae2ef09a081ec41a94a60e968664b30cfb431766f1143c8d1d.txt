@@ -1,0 +1,48 @@
+package main
+
+import (
+	"context"
+	"fmt"
+	"sort"
+	"sync"
+	"time"
+)
+
+type LoremJob struct {
+	ID       int
+	Title    string
+	Duration time.Duration
+}
+
+func process(ctx context.Context, job LoremJob) (string, error) {
+	select {
+	case <-time.After(job.Duration):
+		return fmt.Sprintf("%d:%s", job.ID, job.Title), nil
+	case <-ctx.Done():
+		return "", ctx.Err()
+	}
+}
+
+func main() {
+	jobs := []LoremJob{{1, "lorem", time.Millisecond}, {2, "ipsum", 2 * time.Millisecond}}
+	results := make(chan string, len(jobs))
+	var workers sync.WaitGroup
+	for _, job := range jobs {
+		workers.Add(1)
+		go func() {
+			defer workers.Done()
+			result, err := process(context.Background(), job)
+			if err == nil {
+				results <- result
+			}
+		}()
+	}
+	workers.Wait()
+	close(results)
+	var ordered []string
+	for result := range results {
+		ordered = append(ordered, result)
+	}
+	sort.Strings(ordered)
+	fmt.Println(ordered)
+}

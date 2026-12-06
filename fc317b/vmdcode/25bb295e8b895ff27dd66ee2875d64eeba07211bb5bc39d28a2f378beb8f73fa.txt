@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+readonly LOREM_ROOT="${1:-./lorem}"
+readonly LOREM_OUTPUT="${2:-./ipsum}"
+
+mkdir -p "$LOREM_OUTPUT"
+count=0
+while IFS= read -r -d '' source_file; do
+  relative_path="${source_file#"$LOREM_ROOT"/}"
+  target_file="$LOREM_OUTPUT/$relative_path"
+  mkdir -p "$(dirname "$target_file")"
+  cp "$source_file" "$target_file"
+  count=$((count + 1))
+done < <(find "$LOREM_ROOT" -type f -name '*.md' -print0)
+
+printf 'Lorem copied %d files to %s\n' "$count" "$LOREM_OUTPUT"

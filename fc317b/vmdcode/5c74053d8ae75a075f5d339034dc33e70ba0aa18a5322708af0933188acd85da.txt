@@ -1,0 +1,22 @@
+flowchart TD
+  A[Lorem ipsum dolor sit amet] --> B[Consectetur adipiscing elit]
+  A --> C[Sed do eiusmod tempor]
+  B --> D{Incididunt ut labore}
+  C --> D
+  D -->|Lorem ipsum| E[Dolore magna aliqua]
+  D -->|Dolor sit amet| F[Ut enim ad minim]
+  E --> G[Quis nostrud exercitation]
+  F --> G
+  G --> H[Ullamco laboris nisi]
+  H --> I[Ut aliquip ex ea]
+  I --> J[Commodo consequat duis]
+  J --> K[Autre irure dolor]
+  K --> L[Reprehenderit in voluptate]
+  L --> M[Velit esse cillum]
+  M --> N[Dolore eu fugiat]
+  N --> O[Nulla pariatur excepteur]
+  O --> P[Sint occaecat cupidatat]
+  P --> Q[Non proident sunt]
+  Q --> R[Culpa qui officia]
+  R --> S[Deserunt mollit anim]
+  S --> T[Id est laborum]

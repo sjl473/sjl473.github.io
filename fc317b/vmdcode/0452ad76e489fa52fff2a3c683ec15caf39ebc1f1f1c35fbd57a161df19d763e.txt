@@ -1,0 +1,17 @@
+{
+  "lorem": {
+    "title": "Lorem ipsum dolor",
+    "version": 3,
+    "enabled": true,
+    "labels": ["ipsum", "dolor", "sit"],
+    "limits": {
+      "minimum": 1,
+      "maximum": 42,
+      "ratio": 0.75
+    },
+    "entries": [
+      { "id": 1, "name": "lorem", "published": true },
+      { "id": 2, "name": "ipsum", "published": false }
+    ]
+  }
+}

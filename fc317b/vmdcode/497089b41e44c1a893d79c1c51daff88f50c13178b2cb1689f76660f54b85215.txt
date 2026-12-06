@@ -1,0 +1,36 @@
+use std::collections::BTreeMap;
+
+#[derive(Clone, Debug, PartialEq)]
+struct LoremItem {
+    id: u64,
+    title: String,
+    score: f64,
+}
+
+#[derive(Default)]
+struct LoremIndex {
+    items: BTreeMap<u64, LoremItem>,
+}
+
+impl LoremIndex {
+    fn insert(&mut self, item: LoremItem) -> Option<LoremItem> {
+        self.items.insert(item.id, item)
+    }
+
+    fn best(&self, minimum: f64) -> Vec<&LoremItem> {
+        let mut matches: Vec<_> = self.items.values()
+            .filter(|item| item.score >= minimum)
+            .collect();
+        matches.sort_by(|left, right| right.score.total_cmp(&left.score));
+        matches
+    }
+}
+
+fn main() {
+    let mut index = LoremIndex::default();
+    index.insert(LoremItem { id: 1, title: "lorem".into(), score: 8.5 });
+    index.insert(LoremItem { id: 2, title: "ipsum".into(), score: 9.0 });
+    for item in index.best(8.0) {
+        println!("{} {}", item.id, item.title);
+    }
+}

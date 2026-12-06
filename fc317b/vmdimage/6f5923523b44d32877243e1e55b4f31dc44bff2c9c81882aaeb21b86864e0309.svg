@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Results example</title>
+  <desc id="desc">A simple bar chart with four results.</desc>
+  <rect width="640" height="360" rx="24" fill="#fff1f1"/>
+  <g fill="#a2191f">
+    <rect x="100" y="220" width="80" height="80" rx="8"/>
+    <rect x="220" y="160" width="80" height="140" rx="8"/>
+    <rect x="340" y="100" width="80" height="200" rx="8"/>
+    <rect x="460" y="60" width="80" height="240" rx="8"/>
+  </g>
+  <path d="M70 300H570" stroke="#750e13" stroke-width="4"/>
+</svg>

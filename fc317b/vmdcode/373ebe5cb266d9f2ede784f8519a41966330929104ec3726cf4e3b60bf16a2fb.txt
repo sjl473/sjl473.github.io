@@ -1,0 +1,34 @@
+#include <algorithm>
+#include <iostream>
+#include <numeric>
+#include <string>
+#include <vector>
+
+class LoremSeries {
+public:
+    void add(double value) {
+        if (value >= 0.0) values_.push_back(value);
+    }
+
+    double average() const {
+        if (values_.empty()) return 0.0;
+        return std::accumulate(values_.begin(), values_.end(), 0.0) / values_.size();
+    }
+
+    std::vector<double> sorted() const {
+        auto copy = values_;
+        std::sort(copy.begin(), copy.end());
+        return copy;
+    }
+
+private:
+    std::vector<double> values_;
+};
+
+int main() {
+    LoremSeries series;
+    for (double value : {3.0, 1.0, 4.0, 1.5, 2.5}) series.add(value);
+    std::cout << "lorem average: " << series.average() << '\n';
+    for (double value : series.sorted()) std::cout << value << ' ';
+    std::cout << '\n';
+}

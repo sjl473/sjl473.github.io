@@ -1,0 +1,37 @@
+package lorem;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public final class LoremCatalog {
+    public record Entry(long id, String title, boolean published) {}
+
+    private final List<Entry> entries = new ArrayList<>();
+
+    public synchronized void add(Entry entry) {
+        boolean duplicate = entries.stream().anyMatch(item -> item.id() == entry.id());
+        if (duplicate) {
+            throw new IllegalArgumentException("Duplicate lorem entry: " + entry.id());
+        }
+        entries.add(entry);
+    }
+
+    public synchronized List<Entry> publishedEntries() {
+        return entries.stream()
+            .filter(Entry::published)
+            .sorted((left, right) -> Long.compare(left.id(), right.id()))
+            .toList();
+    }
+
+    public synchronized List<Entry> allEntries() {
+        return Collections.unmodifiableList(new ArrayList<>(entries));
+    }
+
+    public static void main(String[] args) {
+        LoremCatalog catalog = new LoremCatalog();
+        catalog.add(new Entry(1, "Lorem ipsum", true));
+        catalog.add(new Entry(2, "Dolor sit", false));
+        catalog.publishedEntries().forEach(System.out::println);
+    }
+}

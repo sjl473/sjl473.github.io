@@ -1,0 +1,31 @@
+classDiagram
+  class LoremIpsum {
+    +String lorem
+    +String ipsum
+    +Integer dolor
+    +loremIpsumDolor()
+    +consecteturAdipiscing()
+    +sedDoEiusmod()
+  }
+  class DolorSit {
+    +String amet
+    +String consectetur
+    +temporIncididunt()
+    +laboreDolore()
+  }
+  class MagnaAliqua {
+    +String enim
+    +String minim
+    +veniamQuis()
+    +nostrudExercitation()
+  }
+  class UllamcoLaboris {
+    +String nisi
+    +String aliquip
+    +commodoConsequat()
+    +duisAute()
+  }
+  LoremIpsum "1" *-- "many" DolorSit : lorem ipsum
+  DolorSit "1" o-- "many" MagnaAliqua : dolor sit
+  MagnaAliqua "1" --> "many" UllamcoLaboris : amet consectetur
+  LoremIpsum <|-- UllamcoLaboris : adipiscing elit

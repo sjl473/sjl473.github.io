@@ -1,0 +1,33 @@
+from dataclasses import dataclass, field
+from statistics import mean
+from typing import Iterable
+
+@dataclass
+class LoremMeasurement:
+    name: str
+    values: list[float] = field(default_factory=list)
+
+    def add(self, value: float) -> None:
+        if value < 0:
+            raise ValueError("Lorem values must be non-negative")
+        self.values.append(value)
+
+    @property
+    def average(self) -> float:
+        return mean(self.values) if self.values else 0.0
+
+    def summary(self) -> dict[str, float | int | str]:
+        return {
+            "name": self.name,
+            "count": len(self.values),
+            "average": round(self.average, 3),
+            "maximum": max(self.values, default=0.0),
+        }
+
+def summarize(measurements: Iterable[LoremMeasurement]) -> list[dict]:
+    return [measurement.summary() for measurement in measurements]
+
+measurement = LoremMeasurement("lorem")
+for value in [1.5, 2.0, 3.5, 5.0]:
+    measurement.add(value)
+print(summarize([measurement]))

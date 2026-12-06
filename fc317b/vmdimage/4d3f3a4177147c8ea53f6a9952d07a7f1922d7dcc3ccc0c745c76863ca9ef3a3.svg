@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture example</title>
+  <desc id="desc">Three connected architecture layers.</desc>
+  <rect width="640" height="360" rx="24" fill="#edf5ff"/>
+  <g fill="#0f62fe">
+    <rect x="80" y="72" width="480" height="56" rx="12"/>
+    <rect x="80" y="152" width="480" height="56" rx="12"/>
+    <rect x="80" y="232" width="480" height="56" rx="12"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="24" fill="#ffffff">
+    <text x="320" y="108">Content</text>
+    <text x="320" y="188">VMD parser</text>
+    <text x="320" y="268">Static website</text>
+  </g>
+</svg>

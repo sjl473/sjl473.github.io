@@ -1,0 +1,30 @@
+:root {
+  --lorem-background: #f4f4f4;
+  --lorem-foreground: #161616;
+  --lorem-accent: #0f62fe;
+  --lorem-spacing: 1rem;
+}
+
+.lorem-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--lorem-spacing);
+  padding: calc(var(--lorem-spacing) * 1.5);
+  color: var(--lorem-foreground);
+  background: var(--lorem-background);
+  border-inline-start: 0.25rem solid var(--lorem-accent);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 12%);
+}
+
+.lorem-card:hover,
+.lorem-card:focus-within {
+  --lorem-accent: #0353e9;
+  transform: translateY(-0.125rem);
+}
+
+@media (max-width: 48rem) {
+  .lorem-card {
+    grid-template-columns: 1fr;
+  }
+}

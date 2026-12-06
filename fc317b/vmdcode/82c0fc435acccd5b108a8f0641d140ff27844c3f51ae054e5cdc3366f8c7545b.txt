@@ -1,0 +1,26 @@
+export function LoremList({ items, onSelect }) {
+  const [query, setQuery] = React.useState('')
+  const visibleItems = items.filter((item) =>
+    item.title.toLowerCase().includes(query.toLowerCase())
+  )
+
+  return (
+    <section className="lorem-list">
+      <label>
+        Lorem ipsum
+        <input
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder="Dolor sit amet"
+        />
+      </label>
+      <ul>
+        {visibleItems.map((item) => (
+          <li key={item.id}>
+            <button onClick={() => onSelect(item)}>{item.title}</button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

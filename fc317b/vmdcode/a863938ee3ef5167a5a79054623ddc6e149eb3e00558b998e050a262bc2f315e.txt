@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+public sealed record LoremEntry(int Id, string Title, IReadOnlyList<string> Tags);
+
+public sealed class LoremService
+{
+    private readonly Dictionary<int, LoremEntry> entries = new();
+
+    public void Add(LoremEntry entry)
+    {
+        if (!entries.TryAdd(entry.Id, entry))
+            throw new InvalidOperationException($"Duplicate lorem entry {entry.Id}");
+    }
+
+    public IEnumerable<LoremEntry> Find(string tag) =>
+        entries.Values
+            .Where(entry => entry.Tags.Contains(tag, StringComparer.OrdinalIgnoreCase))
+            .OrderBy(entry => entry.Title);
+
+    public static void Main()
+    {
+        var service = new LoremService();
+        service.Add(new LoremEntry(1, "Lorem", new[] { "ipsum", "dolor" }));
+        service.Add(new LoremEntry(2, "Sit", new[] { "amet" }));
+        foreach (var entry in service.Find("ipsum")) Console.WriteLine(entry.Title);
+    }
+}

@@ -1,0 +1,176 @@
+{
+  "navigation": [
+    {
+      "title": "markdown",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "table",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Eu fugiat nulla pariatur",
+              "type": "page",
+              "path": "/page/524bfc9c",
+              "hash": "524bfc9c",
+              "mdPath": "dev/content/diagnostics/markdown/table/compile-error.md",
+              "tsxPath": "app/page/524bfc9c/page.tsx",
+              "codeFiles": [],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Diagnostics",
+                "Compile Error",
+                "Invalid Syntax",
+                "Recovery"
+              ],
+              "children": [],
+              "category": "8fa781",
+              "createdAt": "2026-12-06",
+              "lastUpdatedAt": "2026-12-06",
+              "author": [],
+              "folderPath": "markdown/table",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/diagnostics/markdown/table/compile-error.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "categories": {
+    "8fa781": "Lorem compile diagnostics"
+  },
+  "tags": {
+    "Lorem": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c"
+      }
+    ],
+    "Diagnostics": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c"
+      }
+    ],
+    "Compile Error": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c"
+      }
+    ],
+    "Invalid Syntax": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c"
+      }
+    ],
+    "Recovery": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c"
+      }
+    ]
+  },
+  "taggedTitles": {
+    "Lorem": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c",
+        "category": "8fa781",
+        "createdAt": "2026-12-06",
+        "lastUpdatedAt": "2026-12-06",
+        "author": [],
+        "folderPath": "markdown/table"
+      }
+    ],
+    "Diagnostics": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c",
+        "category": "8fa781",
+        "createdAt": "2026-12-06",
+        "lastUpdatedAt": "2026-12-06",
+        "author": [],
+        "folderPath": "markdown/table"
+      }
+    ],
+    "Compile Error": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c",
+        "category": "8fa781",
+        "createdAt": "2026-12-06",
+        "lastUpdatedAt": "2026-12-06",
+        "author": [],
+        "folderPath": "markdown/table"
+      }
+    ],
+    "Invalid Syntax": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c",
+        "category": "8fa781",
+        "createdAt": "2026-12-06",
+        "lastUpdatedAt": "2026-12-06",
+        "author": [],
+        "folderPath": "markdown/table"
+      }
+    ],
+    "Recovery": [
+      {
+        "title": "Eu fugiat nulla pariatur",
+        "path": "/page/524bfc9c",
+        "category": "8fa781",
+        "createdAt": "2026-12-06",
+        "lastUpdatedAt": "2026-12-06",
+        "author": [],
+        "folderPath": "markdown/table"
+      }
+    ]
+  },
+  "categoriesData": {
+    "8fa781": {
+      "articles": [
+        {
+          "title": "Eu fugiat nulla pariatur",
+          "path": "/page/524bfc9c",
+          "tags": [
+            "Lorem",
+            "Diagnostics",
+            "Compile Error",
+            "Invalid Syntax",
+            "Recovery"
+          ],
+          "createdAt": "2026-12-06",
+          "lastUpdatedAt": "2026-12-06",
+          "author": [],
+          "folderPath": "markdown/table"
+        }
+      ]
+    }
+  },
+  "searchIndex": [
+    {
+      "hash": "524bfc9c",
+      "path": "/page/524bfc9c",
+      "title": "Eu fugiat nulla pariatur",
+      "category": "8fa781"
+    }
+  ]
+}

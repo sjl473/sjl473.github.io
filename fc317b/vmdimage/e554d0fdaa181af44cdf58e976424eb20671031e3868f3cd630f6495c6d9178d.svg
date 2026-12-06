@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Workflow example</title>
+  <desc id="desc">A three-step publishing workflow.</desc>
+  <rect width="640" height="360" rx="24" fill="#f4f4f4"/>
+  <g fill="#198038">
+    <circle cx="140" cy="180" r="72"/>
+    <circle cx="320" cy="180" r="72"/>
+    <circle cx="500" cy="180" r="72"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="24" fill="#ffffff">
+    <text x="140" y="188">Write</text>
+    <text x="320" y="188">Build</text>
+    <text x="500" y="188">Publish</text>
+  </g>
+</svg>

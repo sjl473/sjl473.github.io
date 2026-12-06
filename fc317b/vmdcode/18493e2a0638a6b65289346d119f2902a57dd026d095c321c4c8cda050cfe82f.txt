@@ -1,0 +1,34 @@
+interface LoremRecord {
+  readonly id: number
+  title: string
+  labels: string[]
+  completed: boolean
+}
+
+class LoremRepository {
+  private readonly records = new Map<number, LoremRecord>()
+
+  add(record: LoremRecord): LoremRecord {
+    if (this.records.has(record.id)) {
+      throw new Error(`Lorem record ${record.id} already exists`)
+    }
+    this.records.set(record.id, { ...record, labels: [...record.labels] })
+    return record
+  }
+
+  complete(id: number): LoremRecord {
+    const record = this.records.get(id)
+    if (!record) throw new Error(`Lorem record ${id} is missing`)
+    const updated = { ...record, completed: true }
+    this.records.set(id, updated)
+    return updated
+  }
+
+  list(): LoremRecord[] {
+    return [...this.records.values()].sort((left, right) => left.id - right.id)
+  }
+}
+
+const repository = new LoremRepository()
+repository.add({ id: 1, title: 'Lorem ipsum', labels: ['dolor', 'sit'], completed: false })
+console.log(repository.complete(1))

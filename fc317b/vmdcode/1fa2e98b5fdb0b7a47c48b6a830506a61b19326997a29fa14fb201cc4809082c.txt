@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+struct lorem_point {
+    double x;
+    double y;
+};
+
+double lorem_distance_squared(struct lorem_point left, struct lorem_point right) {
+    const double dx = left.x - right.x;
+    const double dy = left.y - right.y;
+    return dx * dx + dy * dy;
+}
+
+int main(void) {
+    const struct lorem_point points[] = {{0.0, 0.0}, {3.0, 4.0}, {6.0, 8.0}};
+    const size_t count = sizeof(points) / sizeof(points[0]);
+    for (size_t index = 1; index < count; ++index) {
+        const double distance = lorem_distance_squared(points[index - 1], points[index]);
+        printf("lorem %zu: %.2f\n", index, distance);
+    }
+    return EXIT_SUCCESS;
+}

@@ -1,0 +1,34 @@
+data class LoremEntry(
+    val id: Long,
+    val title: String,
+    val labels: Set<String> = emptySet(),
+    val published: Boolean = false,
+)
+
+class LoremRepository {
+    private val entries = linkedMapOf<Long, LoremEntry>()
+
+    fun add(entry: LoremEntry) {
+        require(entries.putIfAbsent(entry.id, entry) == null) {
+            "Duplicate lorem entry ${entry.id}"
+        }
+    }
+
+    fun publish(id: Long) {
+        val entry = entries.getValue(id)
+        entries[id] = entry.copy(published = true)
+    }
+
+    fun publishedWithLabel(label: String): List<LoremEntry> =
+        entries.values
+            .filter { it.published && label in it.labels }
+            .sortedBy { it.title }
+}
+
+fun main() {
+    val repository = LoremRepository()
+    repository.add(LoremEntry(1, "Lorem", setOf("ipsum")))
+    repository.add(LoremEntry(2, "Dolor", setOf("sit")))
+    repository.publish(1)
+    println(repository.publishedWithLabel("ipsum"))
+}

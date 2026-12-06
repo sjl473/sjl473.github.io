@@ -1,0 +1,29 @@
+CREATE TABLE lorem_entry (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    title VARCHAR(200) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    published BOOLEAN NOT NULL DEFAULT FALSE,
+    score DECIMAL(8, 2) NOT NULL DEFAULT 0,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX lorem_entry_category_score
+    ON lorem_entry (category, score DESC);
+
+WITH ranked_entries AS (
+    SELECT
+        id,
+        title,
+        category,
+        score,
+        ROW_NUMBER() OVER (
+            PARTITION BY category
+            ORDER BY score DESC, id ASC
+        ) AS category_rank
+    FROM lorem_entry
+    WHERE published = TRUE
+)
+SELECT id, title, category, score
+FROM ranked_entries
+WHERE category_rank <= 5
+ORDER BY category, category_rank;

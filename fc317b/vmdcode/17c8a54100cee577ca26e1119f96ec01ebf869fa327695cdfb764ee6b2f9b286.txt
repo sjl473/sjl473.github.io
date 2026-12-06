@@ -1,0 +1,19 @@
+stateDiagram-v2
+  state "Lorem ipsum dolor" as Lorem
+  state "Consectetur adipiscing" as Ipsum
+  state "Sed do eiusmod" as Dolor
+  state "Incididunt ut labore" as Sit
+  state "Dolore magna aliqua" as Amet
+  state "Ut enim ad minim" as Elit
+  state "Quis nostrud exercitation" as Tempor
+  [*] --> Lorem
+  Lorem --> Ipsum: Lorem ipsum dolor sit amet
+  Ipsum --> Dolor: Consectetur adipiscing elit
+  Dolor --> Sit: Sed do eiusmod tempor
+  Sit --> Amet: Incididunt ut labore
+  Amet --> Elit: Dolore magna aliqua
+  Elit --> Tempor: Ut enim ad minim veniam
+  Tempor --> Ipsum: Quis nostrud exercitation
+  Dolor --> Lorem: Ullamco laboris nisi
+  Amet --> Dolor: Ut aliquip ex ea
+  Tempor --> [*]: Commodo consequat duis aute

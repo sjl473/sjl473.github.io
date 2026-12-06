@@ -1,0 +1,32 @@
+import Foundation
+
+struct LoremTask: Identifiable, Codable {
+    let id: UUID
+    var title: String
+    var completed: Bool
+    var labels: [String]
+}
+
+final class LoremStore {
+    private(set) var tasks: [LoremTask] = []
+
+    func add(title: String, labels: [String] = []) -> LoremTask {
+        let task = LoremTask(id: UUID(), title: title, completed: false, labels: labels)
+        tasks.append(task)
+        return task
+    }
+
+    func complete(id: UUID) {
+        guard let index = tasks.firstIndex(where: { $0.id == id }) else { return }
+        tasks[index].completed = true
+    }
+
+    func pendingTitles() -> [String] {
+        tasks.filter { !$0.completed }.map(\.title).sorted()
+    }
+}
+
+let store = LoremStore()
+let task = store.add(title: "Lorem ipsum", labels: ["dolor"])
+store.complete(id: task.id)
+print(store.pendingTitles())

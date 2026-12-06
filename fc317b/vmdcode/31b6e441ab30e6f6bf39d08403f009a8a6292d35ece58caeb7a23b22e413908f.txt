@@ -1,0 +1,23 @@
+sequenceDiagram
+  autonumber
+  participant L as Lorem
+  participant I as Ipsum
+  participant D as Dolor
+  participant S as Sit
+  participant A as Amet
+  L->>I: Lorem ipsum dolor sit amet consectetur
+  activate I
+  I->>D: Adipiscing elit sed do eiusmod tempor
+  D->>S: Incididunt ut labore et dolore magna
+  S-->>D: Aliqua enim ad minim veniam quis
+  D-->>I: Nostrud exercitation ullamco laboris
+  deactivate I
+  I-->>L: Nisi ut aliquip ex ea commodo consequat
+  loop Lorem ipsum dolor sit amet
+    L->>I: Duis aute irure dolor in reprehenderit
+    I->>D: Voluptate velit esse cillum dolore
+    D->>S: Eu fugiat nulla pariatur excepteur
+    S-->>L: Sint occaecat cupidatat non proident
+  end
+  Note over L,A: Lorem ipsum dolor sit amet consectetur adipiscing elit
+  A-->>L: Sunt in culpa qui officia deserunt mollit anim

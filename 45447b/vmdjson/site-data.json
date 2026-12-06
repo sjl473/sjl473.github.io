@@ -1,0 +1,816 @@
+{
+  "navigation": [
+    {
+      "title": "dates",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "Ex ea commodo consequat",
+          "type": "page",
+          "path": "/page/4089b8a1",
+          "hash": "4089b8a1",
+          "mdPath": "dev/content/metadata/dates/git.md",
+          "tsxPath": "app/page/4089b8a1/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5c74053d8ae75a075f5d339034dc33e70ba0aa18a5322708af0933188acd85da.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Git",
+            "Front Matter"
+          ],
+          "children": [],
+          "category": "45447b",
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/metadata/dates/git.md"
+        },
+        {
+          "title": "Duis aute irure dolor",
+          "type": "page",
+          "path": "/page/dbba2315",
+          "hash": "dbba2315",
+          "mdPath": "dev/content/metadata/dates/default.md",
+          "tsxPath": "app/page/dbba2315/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5c74053d8ae75a075f5d339034dc33e70ba0aa18a5322708af0933188acd85da.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Default",
+            "Front Matter"
+          ],
+          "children": [],
+          "category": "45447b",
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/metadata/dates/default.md"
+        },
+        {
+          "title": "In reprehenderit in voluptate",
+          "type": "page",
+          "path": "/page/a430f9d1",
+          "hash": "a430f9d1",
+          "mdPath": "dev/content/metadata/dates/omitted.md",
+          "tsxPath": "app/page/a430f9d1/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5c74053d8ae75a075f5d339034dc33e70ba0aa18a5322708af0933188acd85da.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+            }
+          ],
+          "images": [
+            {
+              "originalName": "architecture.svg",
+              "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+            },
+            {
+              "originalName": "workflow.svg",
+              "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+            },
+            {
+              "originalName": "results.svg",
+              "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+            },
+            {
+              "originalName": "architecture.svg",
+              "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+            },
+            {
+              "originalName": "workflow.svg",
+              "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+            },
+            {
+              "originalName": "results.svg",
+              "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+            }
+          ],
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Omitted",
+            "Front Matter"
+          ],
+          "children": [],
+          "category": "45447b",
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/metadata/dates/omitted.md"
+        }
+      ]
+    },
+    {
+      "title": "authors",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "Velit esse cillum dolore",
+          "type": "page",
+          "path": "/page/7830d655",
+          "hash": "7830d655",
+          "mdPath": "dev/content/metadata/authors/manual.md",
+          "tsxPath": "app/page/7830d655/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Manual",
+            "Authors"
+          ],
+          "children": [],
+          "category": "45447b",
+          "createdAt": "2020-01-01",
+          "lastUpdatedAt": "2020-01-02",
+          "author": [
+            {
+              "name": "Lorem Ipsum",
+              "email": "lorem@example.com"
+            },
+            {
+              "name": "Dolor Sit",
+              "github": "https://example.com/dolor"
+            }
+          ],
+          "folderPath": "authors",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/metadata/authors/manual.md"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "originalPath": "dev/content/assets/architecture.svg",
+      "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+    },
+    {
+      "originalPath": "dev/content/assets/workflow.svg",
+      "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+    },
+    {
+      "originalPath": "dev/content/assets/results.svg",
+      "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+    }
+  ],
+  "categories": {
+    "45447b": "Lorem metadata laboratory"
+  },
+  "tags": {
+    "Lorem": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1"
+      },
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655"
+      }
+    ],
+    "Metadata": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1"
+      },
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655"
+      }
+    ],
+    "Git": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1"
+      }
+    ],
+    "Front Matter": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1"
+      }
+    ],
+    "Default": [
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315"
+      }
+    ],
+    "Omitted": [
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1"
+      }
+    ],
+    "Manual": [
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655"
+      }
+    ],
+    "Authors": [
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655"
+      }
+    ]
+  },
+  "taggedTitles": {
+    "Lorem": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655",
+        "category": "45447b",
+        "createdAt": "2020-01-01",
+        "lastUpdatedAt": "2020-01-02",
+        "author": [
+          {
+            "name": "Lorem Ipsum",
+            "email": "lorem@example.com"
+          },
+          {
+            "name": "Dolor Sit",
+            "github": "https://example.com/dolor"
+          }
+        ],
+        "folderPath": "authors"
+      }
+    ],
+    "Metadata": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655",
+        "category": "45447b",
+        "createdAt": "2020-01-01",
+        "lastUpdatedAt": "2020-01-02",
+        "author": [
+          {
+            "name": "Lorem Ipsum",
+            "email": "lorem@example.com"
+          },
+          {
+            "name": "Dolor Sit",
+            "github": "https://example.com/dolor"
+          }
+        ],
+        "folderPath": "authors"
+      }
+    ],
+    "Git": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      }
+    ],
+    "Front Matter": [
+      {
+        "title": "Ex ea commodo consequat",
+        "path": "/page/4089b8a1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      },
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      }
+    ],
+    "Default": [
+      {
+        "title": "Duis aute irure dolor",
+        "path": "/page/dbba2315",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      }
+    ],
+    "Omitted": [
+      {
+        "title": "In reprehenderit in voluptate",
+        "path": "/page/a430f9d1",
+        "category": "45447b",
+        "createdAt": "2024-01-01",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          },
+          {
+            "name": "Metadata Example",
+            "email": "metadata@example.com"
+          }
+        ],
+        "folderPath": "dates"
+      }
+    ],
+    "Manual": [
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655",
+        "category": "45447b",
+        "createdAt": "2020-01-01",
+        "lastUpdatedAt": "2020-01-02",
+        "author": [
+          {
+            "name": "Lorem Ipsum",
+            "email": "lorem@example.com"
+          },
+          {
+            "name": "Dolor Sit",
+            "github": "https://example.com/dolor"
+          }
+        ],
+        "folderPath": "authors"
+      }
+    ],
+    "Authors": [
+      {
+        "title": "Velit esse cillum dolore",
+        "path": "/page/7830d655",
+        "category": "45447b",
+        "createdAt": "2020-01-01",
+        "lastUpdatedAt": "2020-01-02",
+        "author": [
+          {
+            "name": "Lorem Ipsum",
+            "email": "lorem@example.com"
+          },
+          {
+            "name": "Dolor Sit",
+            "github": "https://example.com/dolor"
+          }
+        ],
+        "folderPath": "authors"
+      }
+    ]
+  },
+  "categoriesData": {
+    "45447b": {
+      "articles": [
+        {
+          "title": "Ex ea commodo consequat",
+          "path": "/page/4089b8a1",
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Git",
+            "Front Matter"
+          ],
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates"
+        },
+        {
+          "title": "Duis aute irure dolor",
+          "path": "/page/dbba2315",
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Default",
+            "Front Matter"
+          ],
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates"
+        },
+        {
+          "title": "In reprehenderit in voluptate",
+          "path": "/page/a430f9d1",
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Omitted",
+            "Front Matter"
+          ],
+          "createdAt": "2024-01-01",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            },
+            {
+              "name": "Metadata Example",
+              "email": "metadata@example.com"
+            }
+          ],
+          "folderPath": "dates"
+        },
+        {
+          "title": "Velit esse cillum dolore",
+          "path": "/page/7830d655",
+          "tags": [
+            "Lorem",
+            "Metadata",
+            "Manual",
+            "Authors"
+          ],
+          "createdAt": "2020-01-01",
+          "lastUpdatedAt": "2020-01-02",
+          "author": [
+            {
+              "name": "Lorem Ipsum",
+              "email": "lorem@example.com"
+            },
+            {
+              "name": "Dolor Sit",
+              "github": "https://example.com/dolor"
+            }
+          ],
+          "folderPath": "authors"
+        }
+      ]
+    }
+  },
+  "searchIndex": [
+    {
+      "hash": "4089b8a1",
+      "path": "/page/4089b8a1",
+      "title": "Ex ea commodo consequat",
+      "category": "45447b"
+    },
+    {
+      "hash": "dbba2315",
+      "path": "/page/dbba2315",
+      "title": "Duis aute irure dolor",
+      "category": "45447b"
+    },
+    {
+      "hash": "a430f9d1",
+      "path": "/page/a430f9d1",
+      "title": "In reprehenderit in voluptate",
+      "category": "45447b"
+    },
+    {
+      "hash": "7830d655",
+      "path": "/page/7830d655",
+      "title": "Velit esse cillum dolore",
+      "category": "45447b"
+    }
+  ]
+}

@@ -1,0 +1,3471 @@
+{
+  "navigation": [
+    {
+      "title": "guides",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "Lorem ipsum dolor sit amet",
+          "type": "page",
+          "path": "/page/3ea38114",
+          "hash": "3ea38114",
+          "mdPath": "dev/content/vmd-examples/guides/technical-guide.md",
+          "tsxPath": "app/page/3ea38114/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Guide",
+            "Longform",
+            "Reference"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "guides",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/guides/technical-guide.md"
+        },
+        {
+          "title": "Consectetur adipiscing elit sed",
+          "type": "page",
+          "path": "/page/9e032e2f",
+          "hash": "9e032e2f",
+          "mdPath": "dev/content/vmd-examples/guides/research-report.md",
+          "tsxPath": "app/page/9e032e2f/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Research",
+            "Mathematics",
+            "Longform"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "guides",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/guides/research-report.md"
+        }
+      ]
+    },
+    {
+      "title": "code",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "web",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Lorem client languages",
+              "type": "page",
+              "path": "/page/8074e867",
+              "hash": "8074e867",
+              "mdPath": "dev/content/vmd-examples/code/web/client-languages.md",
+              "tsxPath": "app/page/8074e867/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/18493e2a0638a6b65289346d119f2902a57dd026d095c321c4c8cda050cfe82f.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/4c78c5f6d61fdda43a6f28eb45a0f62aca3320227fdd1964e7a4142353dada9b.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/82c0fc435acccd5b108a8f0641d140ff27844c3f51ae054e5cdc3366f8c7545b.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/f1976cc5e75e574bb48fc02f094e86492c922224191f019871953f7299812f87.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Code",
+                "TypeScript",
+                "JavaScript",
+                "JSX",
+                "TSX"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "code/web",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/code/web/client-languages.md"
+            }
+          ]
+        },
+        {
+          "title": "backend",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Ipsum backend languages",
+              "type": "page",
+              "path": "/page/34c55ac2",
+              "hash": "34c55ac2",
+              "mdPath": "dev/content/vmd-examples/code/backend/general-purpose.md",
+              "tsxPath": "app/page/34c55ac2/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/7cc58b58fd2e14f812fd75a40ab42b8c34707938c4055d110c9855df040e2912.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/dc8646fb92c6d63a4e00e5cd99a2e4f461c8b2eca517b65f560fb0a04a527702.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/14126ec4a588e5ae2ef09a081ec41a94a60e968664b30cfb431766f1143c8d1d.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Code",
+                "Python",
+                "Java",
+                "Go"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "code/backend",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/code/backend/general-purpose.md"
+            }
+          ]
+        },
+        {
+          "title": "systems",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Dolor native languages",
+              "type": "page",
+              "path": "/page/d3a3735e",
+              "hash": "d3a3735e",
+              "mdPath": "dev/content/vmd-examples/code/systems/native-languages.md",
+              "tsxPath": "app/page/d3a3735e/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/497089b41e44c1a893d79c1c51daff88f50c13178b2cb1689f76660f54b85215.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/1fa2e98b5fdb0b7a47c48b6a830506a61b19326997a29fa14fb201cc4809082c.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/373ebe5cb266d9f2ede784f8519a41966330929104ec3726cf4e3b60bf16a2fb.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/a863938ee3ef5167a5a79054623ddc6e149eb3e00558b998e050a262bc2f315e.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Code",
+                "Rust",
+                "C",
+                "C++",
+                "C#"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "code/systems",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/code/systems/native-languages.md"
+            },
+            {
+              "title": "Sit mobile languages",
+              "type": "page",
+              "path": "/page/06e9e0f3",
+              "hash": "06e9e0f3",
+              "mdPath": "dev/content/vmd-examples/code/systems/mobile-languages.md",
+              "tsxPath": "app/page/06e9e0f3/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/fa8252550c9424a905b28af973187c91ab6865b701e95b9a84a6e8aea9fd8a87.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3fe6a96cafdc144c5224442c5f2f5c63bc02a2398fda2bb10ee217acde88d113.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Code",
+                "Swift",
+                "Kotlin",
+                "Mobile"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "code/systems",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/code/systems/mobile-languages.md"
+            }
+          ]
+        },
+        {
+          "title": "data",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Amet query and configuration",
+              "type": "page",
+              "path": "/page/081f780e",
+              "hash": "081f780e",
+              "mdPath": "dev/content/vmd-examples/code/data/query-and-config.md",
+              "tsxPath": "app/page/081f780e/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/25bb295e8b895ff27dd66ee2875d64eeba07211bb5bc39d28a2f378beb8f73fa.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/0e3b65cef52eb9a3414f6b3c3f35de19adc331bdccdb633928b756fcef6235a4.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/0452ad76e489fa52fff2a3c683ec15caf39ebc1f1f1c35fbd57a161df19d763e.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/13ebfdbe82e975feabed7020982c1a7595050a1819c08b822d9a51966e64bdd6.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/2432cef547362dfb6f6bbdb9e3119d82df7a5ceb592bd9cab4cf8c4a38c8fcf1.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Code",
+                "Bash",
+                "SQL",
+                "JSON",
+                "CSS",
+                "Markdown"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "code/data",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/code/data/query-and-config.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "compositions",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "Tempor incididunt ut labore",
+          "type": "page",
+          "path": "/page/a530f117",
+          "hash": "a530f117",
+          "mdPath": "dev/content/vmd-examples/compositions/nested-handbook.md",
+          "tsxPath": "app/page/a530f117/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Handbook",
+            "Callouts",
+            "Composition"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/compositions/nested-handbook.md"
+        },
+        {
+          "title": "Dolore magna aliqua enim",
+          "type": "page",
+          "path": "/page/50d05000",
+          "hash": "50d05000",
+          "mdPath": "dev/content/vmd-examples/compositions/blockquotes-and-references.md",
+          "tsxPath": "app/page/50d05000/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5c74053d8ae75a075f5d339034dc33e70ba0aa18a5322708af0933188acd85da.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "VMD",
+            "References",
+            "Blockquotes",
+            "Links"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/compositions/blockquotes-and-references.md"
+        }
+      ]
+    },
+    {
+      "title": "media",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "diagrams",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Ut enim ad minim veniam",
+              "type": "page",
+              "path": "/page/157a5dfa",
+              "hash": "157a5dfa",
+              "mdPath": "dev/content/vmd-examples/media/diagrams/mermaid-diagrams.md",
+              "tsxPath": "app/page/157a5dfa/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/00bd78ff9e2d2c89dfdcfda590446979794d0fca1c52071df39ae97142068a40.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/5c74053d8ae75a075f5d339034dc33e70ba0aa18a5322708af0933188acd85da.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "VMD",
+                "Mermaid",
+                "Diagrams",
+                "Visualization"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "media/diagrams",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/media/diagrams/mermaid-diagrams.md"
+            }
+          ]
+        },
+        {
+          "title": "galleries",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Quis nostrud exercitation ullamco",
+              "type": "page",
+              "path": "/page/e60a8f6a",
+              "hash": "e60a8f6a",
+              "mdPath": "dev/content/vmd-examples/media/galleries/image-gallery.md",
+              "tsxPath": "app/page/e60a8f6a/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/31b6e441ab30e6f6bf39d08403f009a8a6292d35ece58caeb7a23b22e413908f.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+                }
+              ],
+              "images": [
+                {
+                  "originalName": "architecture.svg",
+                  "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+                },
+                {
+                  "originalName": "workflow.svg",
+                  "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+                },
+                {
+                  "originalName": "results.svg",
+                  "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+                },
+                {
+                  "originalName": "architecture.svg",
+                  "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+                },
+                {
+                  "originalName": "workflow.svg",
+                  "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+                },
+                {
+                  "originalName": "results.svg",
+                  "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+                }
+              ],
+              "tags": [
+                "Lorem",
+                "VMD",
+                "Images",
+                "Gallery",
+                "Post Layout"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "media/galleries",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/media/galleries/image-gallery.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "tables",
+      "type": "folder",
+      "path": "",
+      "hash": "",
+      "mdPath": "",
+      "tsxPath": "",
+      "codeFiles": [],
+      "images": [],
+      "tags": [],
+      "children": [
+        {
+          "title": "Laboris nisi ut aliquip",
+          "type": "page",
+          "path": "/page/7caa6b2a",
+          "hash": "7caa6b2a",
+          "mdPath": "dev/content/vmd-examples/tables/table-showcase.md",
+          "tsxPath": "app/page/7caa6b2a/page.tsx",
+          "codeFiles": [
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/557b8dc7ebacb51f9fccfb68e4d12a00e7c05d5f0384c096fa0fccd780872823.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/00b9f054ecc4952daaea8f11a0d2eec438e31032533719e925f801735c926cea.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/5fb08d3a67e72244f7901406af621e3048e139e2bbcfae2a2f1adb331f7e7487.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/17c8a54100cee577ca26e1119f96ec01ebf869fa327695cdfb764ee6b2f9b286.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/28e11cb95fc75d0f44288b601b9c76c95fd1438a2bdeff4794be2a1f31e96b77.txt"
+            },
+            {
+              "originalPath": "",
+              "hashPath": "vmdcode/059f2324f3934cd0f5fbe57a161650367bc5d402c0c029b32ed0e1076c82af60.txt"
+            }
+          ],
+          "images": [],
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Tables",
+            "Tablevmd",
+            "Tablegridvmd"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/table-showcase.md"
+        },
+        {
+          "title": "plain",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Lorem tabula prima",
+              "type": "page",
+              "path": "/page/4e05ed91",
+              "hash": "4e05ed91",
+              "mdPath": "dev/content/vmd-examples/tables/plain/basic.md",
+              "tsxPath": "app/page/4e05ed91/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/99d79b673c1ba8c661f9e08da71e56b3f2a99013f4101b2ceb44aef20058a22e.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/31a152987f25cb82aa22c20119530ae36ed01fb1f438a1341b44e3de92d1b067.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/f4ad993fd09aea035a0e9fbf2a41bb9d9144fbc026df1c58af17ced8ea8b6d30.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/401a1ca31cb76b8b57179fff8cecdbbeb3b088cd91c5fbc4ff126afaf03cae3b.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/9196bcdd05917e010a84edd75fd538d2a169a151d9b2ea3447413702fbeff866.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/16297fe376d16c585fe384c89d8405c634d46c174da32fb17945f29cd0c44280.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablevmd",
+                "Basic"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/plain",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/plain/basic.md"
+            },
+            {
+              "title": "Ipsum tabula secunda",
+              "type": "page",
+              "path": "/page/255f513d",
+              "hash": "255f513d",
+              "mdPath": "dev/content/vmd-examples/tables/plain/catalog.md",
+              "tsxPath": "app/page/255f513d/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/8899f1995e5daf393ca544cf9b4151d5bf635aeb19dfc5710979894170af3291.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/2b887fd813e219db8df4bcdeef141258aaa026b697c736cd6d4fb26a88b85699.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/9ebd6872e3752534239425376302d7f46e2ea55a7588cca7fbd9acc4aea71fe5.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3a50c4c79a80c9b7ae00bceef962b98d3cac8f57d9216ce9834298849e3c81e4.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3e88eefaf621176110caad659f2f48e7bef59bc405590e536d91815f3127689a.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/ceeddb8d459979ad683e9f576b2d8dd9a80d35867b59a50b765a6a8028a88ae8.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablevmd",
+                "Catalog"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/plain",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/plain/catalog.md"
+            },
+            {
+              "title": "Dolor tabula tertia",
+              "type": "page",
+              "path": "/page/b9efa080",
+              "hash": "b9efa080",
+              "mdPath": "dev/content/vmd-examples/tables/plain/records.md",
+              "tsxPath": "app/page/b9efa080/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/2a72fb32da254f8d4f5974ded8e228236ca8accabe87afafcced0194ebdfce9b.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/d705a65951d5bc9f09caa45a874982e4830e2204119332e38ebaa8e58e2f67cd.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/f3bc855be090ebb99f1bf6af99973df02b3d32b4896a61a527427b879d95a160.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/fad6e6801240bd449624705e8e8fc48a24ba134da5b627664fb9ea221d923eff.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/64774c55401e34d201450e4b3212796b0e9cc8c4e4b280f52358f3a14ac86f73.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3236563c4f5bf6ad2b1e2460d84b69e146ccfb70771ba74f0c75a8b7bfb30254.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablevmd",
+                "Pagination"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/plain",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/plain/records.md"
+            }
+          ]
+        },
+        {
+          "title": "grid",
+          "type": "folder",
+          "path": "",
+          "hash": "",
+          "mdPath": "",
+          "tsxPath": "",
+          "codeFiles": [],
+          "images": [],
+          "tags": [],
+          "children": [
+            {
+              "title": "Amet tabula quarta",
+              "type": "page",
+              "path": "/page/6bc3e744",
+              "hash": "6bc3e744",
+              "mdPath": "dev/content/vmd-examples/tables/grid/alignment.md",
+              "tsxPath": "app/page/6bc3e744/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/a5263a089c11ebdc67b1a715a60ce2e2a030a6f0ea461411ef81320c22e76f66.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/692dd661885a274b8995144ac555e7f498294587e3d094236689d6bc25c90ddf.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/ca259d3f12ecaa0bbd24aa5e0027f45aca5f35a20a50f48e4a35f9d14e88e5f0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/1a7605c1cdedf120e455e96e350c7c3833550a663deb3a4a8d1685573f5eca06.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3189ab07971b5b289421cca9621b92356c9aeab8f8520a2f408a5d50675061b6.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/16f7bacf805232e6b80d7ae5bdbeacc0597e30f4bdc30ef464749dae945a7514.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/13fb0da2f42dc6d7421998f7fd632a35b4f0b4efd2191246d7cd9dcd3a628c2a.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3186051ffecf7513f47030720959c392bd65f06b4dee2c161417de218a38fd94.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3be421ef9fd982119a133bf9f83a792817967325f0ca819d5e6cf1c0729b0fb0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/0696e65dd3df8c233f3d11e379324b80106b18f2b7cb04f182d8dc905604718e.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/d33dde280d97b7ac6638f06bd1c6cac55d70e472c562c33e2bee11e2b08841ca.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/e2a7204874ba3cdd790266f50b1438ede1bd18c26878ff657d2463a8386d3bf5.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablegridvmd",
+                "Alignment"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/grid",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/grid/alignment.md"
+            },
+            {
+              "title": "Elit tabula quinta",
+              "type": "page",
+              "path": "/page/bfdf1521",
+              "hash": "bfdf1521",
+              "mdPath": "dev/content/vmd-examples/tables/grid/formatting.md",
+              "tsxPath": "app/page/bfdf1521/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/a5263a089c11ebdc67b1a715a60ce2e2a030a6f0ea461411ef81320c22e76f66.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/692dd661885a274b8995144ac555e7f498294587e3d094236689d6bc25c90ddf.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/ca259d3f12ecaa0bbd24aa5e0027f45aca5f35a20a50f48e4a35f9d14e88e5f0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/1a7605c1cdedf120e455e96e350c7c3833550a663deb3a4a8d1685573f5eca06.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3189ab07971b5b289421cca9621b92356c9aeab8f8520a2f408a5d50675061b6.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/16f7bacf805232e6b80d7ae5bdbeacc0597e30f4bdc30ef464749dae945a7514.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/13fb0da2f42dc6d7421998f7fd632a35b4f0b4efd2191246d7cd9dcd3a628c2a.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3186051ffecf7513f47030720959c392bd65f06b4dee2c161417de218a38fd94.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3be421ef9fd982119a133bf9f83a792817967325f0ca819d5e6cf1c0729b0fb0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/0696e65dd3df8c233f3d11e379324b80106b18f2b7cb04f182d8dc905604718e.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/d33dde280d97b7ac6638f06bd1c6cac55d70e472c562c33e2bee11e2b08841ca.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/e2a7204874ba3cdd790266f50b1438ede1bd18c26878ff657d2463a8386d3bf5.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablegridvmd",
+                "Formatting"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/grid",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/grid/formatting.md"
+            },
+            {
+              "title": "Tempor tabula sexta",
+              "type": "page",
+              "path": "/page/230022b2",
+              "hash": "230022b2",
+              "mdPath": "dev/content/vmd-examples/tables/grid/wide.md",
+              "tsxPath": "app/page/230022b2/page.tsx",
+              "codeFiles": [
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/a5263a089c11ebdc67b1a715a60ce2e2a030a6f0ea461411ef81320c22e76f66.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/692dd661885a274b8995144ac555e7f498294587e3d094236689d6bc25c90ddf.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/ca259d3f12ecaa0bbd24aa5e0027f45aca5f35a20a50f48e4a35f9d14e88e5f0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/1a7605c1cdedf120e455e96e350c7c3833550a663deb3a4a8d1685573f5eca06.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3189ab07971b5b289421cca9621b92356c9aeab8f8520a2f408a5d50675061b6.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/16f7bacf805232e6b80d7ae5bdbeacc0597e30f4bdc30ef464749dae945a7514.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/13fb0da2f42dc6d7421998f7fd632a35b4f0b4efd2191246d7cd9dcd3a628c2a.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3186051ffecf7513f47030720959c392bd65f06b4dee2c161417de218a38fd94.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/3be421ef9fd982119a133bf9f83a792817967325f0ca819d5e6cf1c0729b0fb0.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/0696e65dd3df8c233f3d11e379324b80106b18f2b7cb04f182d8dc905604718e.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/d33dde280d97b7ac6638f06bd1c6cac55d70e472c562c33e2bee11e2b08841ca.txt"
+                },
+                {
+                  "originalPath": "",
+                  "hashPath": "vmdcode/e2a7204874ba3cdd790266f50b1438ede1bd18c26878ff657d2463a8386d3bf5.txt"
+                }
+              ],
+              "images": [],
+              "tags": [
+                "Lorem",
+                "Tables",
+                "Tablegridvmd",
+                "Wide"
+              ],
+              "children": [],
+              "category": "fc317b",
+              "createdAt": "2026-12-07",
+              "lastUpdatedAt": "2026-12-07",
+              "author": [
+                {
+                  "name": "sjl473",
+                  "email": "sjl473@outlook.com"
+                }
+              ],
+              "folderPath": "tables/grid",
+              "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/tables/grid/wide.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "originalPath": "dev/content/assets/architecture.svg",
+      "hashPath": "vmdimage/4d3f3a4177147c8ea53f6a9952d07a7f1922d7dcc3ccc0c745c76863ca9ef3a3.svg"
+    },
+    {
+      "originalPath": "dev/content/assets/workflow.svg",
+      "hashPath": "vmdimage/e554d0fdaa181af44cdf58e976424eb20671031e3868f3cd630f6495c6d9178d.svg"
+    },
+    {
+      "originalPath": "dev/content/assets/results.svg",
+      "hashPath": "vmdimage/6f5923523b44d32877243e1e55b4f31dc44bff2c9c81882aaeb21b86864e0309.svg"
+    }
+  ],
+  "categories": {
+    "fc317b": "Lorem syntax compendium"
+  },
+  "tags": {
+    "Lorem": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f"
+      },
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      },
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2"
+      },
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      },
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3"
+      },
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      },
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117"
+      },
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000"
+      },
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa"
+      },
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a"
+      },
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2"
+      }
+    ],
+    "VMD": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f"
+      },
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117"
+      },
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000"
+      },
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa"
+      },
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a"
+      },
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a"
+      }
+    ],
+    "Guide": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114"
+      }
+    ],
+    "Longform": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f"
+      }
+    ],
+    "Reference": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114"
+      }
+    ],
+    "Research": [
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f"
+      }
+    ],
+    "Mathematics": [
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f"
+      }
+    ],
+    "Code": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      },
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2"
+      },
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      },
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3"
+      },
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "TypeScript": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      }
+    ],
+    "JavaScript": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      }
+    ],
+    "JSX": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      }
+    ],
+    "TSX": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867"
+      }
+    ],
+    "Python": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2"
+      }
+    ],
+    "Java": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2"
+      }
+    ],
+    "Go": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2"
+      }
+    ],
+    "Rust": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      }
+    ],
+    "C": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      }
+    ],
+    "C++": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      }
+    ],
+    "C#": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e"
+      }
+    ],
+    "Swift": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3"
+      }
+    ],
+    "Kotlin": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3"
+      }
+    ],
+    "Mobile": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3"
+      }
+    ],
+    "Bash": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "SQL": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "JSON": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "CSS": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "Markdown": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e"
+      }
+    ],
+    "Handbook": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117"
+      }
+    ],
+    "Callouts": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117"
+      }
+    ],
+    "Composition": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117"
+      }
+    ],
+    "References": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000"
+      }
+    ],
+    "Blockquotes": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000"
+      }
+    ],
+    "Links": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000"
+      }
+    ],
+    "Mermaid": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa"
+      }
+    ],
+    "Diagrams": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa"
+      }
+    ],
+    "Visualization": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa"
+      }
+    ],
+    "Images": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a"
+      }
+    ],
+    "Gallery": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a"
+      }
+    ],
+    "Post Layout": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a"
+      }
+    ],
+    "Tables": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2"
+      }
+    ],
+    "Tablevmd": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080"
+      }
+    ],
+    "Tablegridvmd": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2"
+      }
+    ],
+    "Basic": [
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91"
+      }
+    ],
+    "Catalog": [
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d"
+      }
+    ],
+    "Pagination": [
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080"
+      }
+    ],
+    "Alignment": [
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744"
+      }
+    ],
+    "Formatting": [
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521"
+      }
+    ],
+    "Wide": [
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2"
+      }
+    ]
+  },
+  "taggedTitles": {
+    "Lorem": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      },
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      },
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/backend"
+      },
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      },
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      },
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      },
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      },
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      },
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/diagrams"
+      },
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/galleries"
+      },
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ],
+    "VMD": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      },
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      },
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      },
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/diagrams"
+      },
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/galleries"
+      },
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables"
+      }
+    ],
+    "Guide": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      }
+    ],
+    "Longform": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      },
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      }
+    ],
+    "Reference": [
+      {
+        "title": "Lorem ipsum dolor sit amet",
+        "path": "/page/3ea38114",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      }
+    ],
+    "Research": [
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      }
+    ],
+    "Mathematics": [
+      {
+        "title": "Consectetur adipiscing elit sed",
+        "path": "/page/9e032e2f",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "guides"
+      }
+    ],
+    "Code": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      },
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/backend"
+      },
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      },
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      },
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "TypeScript": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      }
+    ],
+    "JavaScript": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      }
+    ],
+    "JSX": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      }
+    ],
+    "TSX": [
+      {
+        "title": "Lorem client languages",
+        "path": "/page/8074e867",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/web"
+      }
+    ],
+    "Python": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/backend"
+      }
+    ],
+    "Java": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/backend"
+      }
+    ],
+    "Go": [
+      {
+        "title": "Ipsum backend languages",
+        "path": "/page/34c55ac2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/backend"
+      }
+    ],
+    "Rust": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "C": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "C++": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "C#": [
+      {
+        "title": "Dolor native languages",
+        "path": "/page/d3a3735e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "Swift": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "Kotlin": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "Mobile": [
+      {
+        "title": "Sit mobile languages",
+        "path": "/page/06e9e0f3",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/systems"
+      }
+    ],
+    "Bash": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "SQL": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "JSON": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "CSS": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "Markdown": [
+      {
+        "title": "Amet query and configuration",
+        "path": "/page/081f780e",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "code/data"
+      }
+    ],
+    "Handbook": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Callouts": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Composition": [
+      {
+        "title": "Tempor incididunt ut labore",
+        "path": "/page/a530f117",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "References": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Blockquotes": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Links": [
+      {
+        "title": "Dolore magna aliqua enim",
+        "path": "/page/50d05000",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Mermaid": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/diagrams"
+      }
+    ],
+    "Diagrams": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/diagrams"
+      }
+    ],
+    "Visualization": [
+      {
+        "title": "Ut enim ad minim veniam",
+        "path": "/page/157a5dfa",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/diagrams"
+      }
+    ],
+    "Images": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/galleries"
+      }
+    ],
+    "Gallery": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/galleries"
+      }
+    ],
+    "Post Layout": [
+      {
+        "title": "Quis nostrud exercitation ullamco",
+        "path": "/page/e60a8f6a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "media/galleries"
+      }
+    ],
+    "Tables": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ],
+    "Tablevmd": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables"
+      },
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      },
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      }
+    ],
+    "Tablegridvmd": [
+      {
+        "title": "Laboris nisi ut aliquip",
+        "path": "/page/7caa6b2a",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables"
+      },
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      },
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ],
+    "Basic": [
+      {
+        "title": "Lorem tabula prima",
+        "path": "/page/4e05ed91",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      }
+    ],
+    "Catalog": [
+      {
+        "title": "Ipsum tabula secunda",
+        "path": "/page/255f513d",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      }
+    ],
+    "Pagination": [
+      {
+        "title": "Dolor tabula tertia",
+        "path": "/page/b9efa080",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/plain"
+      }
+    ],
+    "Alignment": [
+      {
+        "title": "Amet tabula quarta",
+        "path": "/page/6bc3e744",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ],
+    "Formatting": [
+      {
+        "title": "Elit tabula quinta",
+        "path": "/page/bfdf1521",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ],
+    "Wide": [
+      {
+        "title": "Tempor tabula sexta",
+        "path": "/page/230022b2",
+        "category": "fc317b",
+        "createdAt": "2026-12-07",
+        "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "tables/grid"
+      }
+    ]
+  },
+  "categoriesData": {
+    "fc317b": {
+      "articles": [
+        {
+          "title": "Lorem ipsum dolor sit amet",
+          "path": "/page/3ea38114",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Guide",
+            "Longform",
+            "Reference"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "guides"
+        },
+        {
+          "title": "Consectetur adipiscing elit sed",
+          "path": "/page/9e032e2f",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Research",
+            "Mathematics",
+            "Longform"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "guides"
+        },
+        {
+          "title": "Lorem client languages",
+          "path": "/page/8074e867",
+          "tags": [
+            "Lorem",
+            "Code",
+            "TypeScript",
+            "JavaScript",
+            "JSX",
+            "TSX"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "code/web"
+        },
+        {
+          "title": "Ipsum backend languages",
+          "path": "/page/34c55ac2",
+          "tags": [
+            "Lorem",
+            "Code",
+            "Python",
+            "Java",
+            "Go"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "code/backend"
+        },
+        {
+          "title": "Dolor native languages",
+          "path": "/page/d3a3735e",
+          "tags": [
+            "Lorem",
+            "Code",
+            "Rust",
+            "C",
+            "C++",
+            "C#"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "code/systems"
+        },
+        {
+          "title": "Sit mobile languages",
+          "path": "/page/06e9e0f3",
+          "tags": [
+            "Lorem",
+            "Code",
+            "Swift",
+            "Kotlin",
+            "Mobile"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "code/systems"
+        },
+        {
+          "title": "Amet query and configuration",
+          "path": "/page/081f780e",
+          "tags": [
+            "Lorem",
+            "Code",
+            "Bash",
+            "SQL",
+            "JSON",
+            "CSS",
+            "Markdown"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "code/data"
+        },
+        {
+          "title": "Tempor incididunt ut labore",
+          "path": "/page/a530f117",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Handbook",
+            "Callouts",
+            "Composition"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions"
+        },
+        {
+          "title": "Dolore magna aliqua enim",
+          "path": "/page/50d05000",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "References",
+            "Blockquotes",
+            "Links"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions"
+        },
+        {
+          "title": "Ut enim ad minim veniam",
+          "path": "/page/157a5dfa",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Mermaid",
+            "Diagrams",
+            "Visualization"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "media/diagrams"
+        },
+        {
+          "title": "Quis nostrud exercitation ullamco",
+          "path": "/page/e60a8f6a",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Images",
+            "Gallery",
+            "Post Layout"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "media/galleries"
+        },
+        {
+          "title": "Laboris nisi ut aliquip",
+          "path": "/page/7caa6b2a",
+          "tags": [
+            "Lorem",
+            "VMD",
+            "Tables",
+            "Tablevmd",
+            "Tablegridvmd"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables"
+        },
+        {
+          "title": "Lorem tabula prima",
+          "path": "/page/4e05ed91",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablevmd",
+            "Basic"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/plain"
+        },
+        {
+          "title": "Ipsum tabula secunda",
+          "path": "/page/255f513d",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablevmd",
+            "Catalog"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/plain"
+        },
+        {
+          "title": "Dolor tabula tertia",
+          "path": "/page/b9efa080",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablevmd",
+            "Pagination"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/plain"
+        },
+        {
+          "title": "Amet tabula quarta",
+          "path": "/page/6bc3e744",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablegridvmd",
+            "Alignment"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/grid"
+        },
+        {
+          "title": "Elit tabula quinta",
+          "path": "/page/bfdf1521",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablegridvmd",
+            "Formatting"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/grid"
+        },
+        {
+          "title": "Tempor tabula sexta",
+          "path": "/page/230022b2",
+          "tags": [
+            "Lorem",
+            "Tables",
+            "Tablegridvmd",
+            "Wide"
+          ],
+          "createdAt": "2026-12-07",
+          "lastUpdatedAt": "2026-12-07",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "tables/grid"
+        }
+      ]
+    }
+  },
+  "searchIndex": [
+    {
+      "hash": "3ea38114",
+      "path": "/page/3ea38114",
+      "title": "Lorem ipsum dolor sit amet",
+      "category": "fc317b"
+    },
+    {
+      "hash": "9e032e2f",
+      "path": "/page/9e032e2f",
+      "title": "Consectetur adipiscing elit sed",
+      "category": "fc317b"
+    },
+    {
+      "hash": "8074e867",
+      "path": "/page/8074e867",
+      "title": "Lorem client languages",
+      "category": "fc317b"
+    },
+    {
+      "hash": "34c55ac2",
+      "path": "/page/34c55ac2",
+      "title": "Ipsum backend languages",
+      "category": "fc317b"
+    },
+    {
+      "hash": "d3a3735e",
+      "path": "/page/d3a3735e",
+      "title": "Dolor native languages",
+      "category": "fc317b"
+    },
+    {
+      "hash": "06e9e0f3",
+      "path": "/page/06e9e0f3",
+      "title": "Sit mobile languages",
+      "category": "fc317b"
+    },
+    {
+      "hash": "081f780e",
+      "path": "/page/081f780e",
+      "title": "Amet query and configuration",
+      "category": "fc317b"
+    },
+    {
+      "hash": "a530f117",
+      "path": "/page/a530f117",
+      "title": "Tempor incididunt ut labore",
+      "category": "fc317b"
+    },
+    {
+      "hash": "50d05000",
+      "path": "/page/50d05000",
+      "title": "Dolore magna aliqua enim",
+      "category": "fc317b"
+    },
+    {
+      "hash": "157a5dfa",
+      "path": "/page/157a5dfa",
+      "title": "Ut enim ad minim veniam",
+      "category": "fc317b"
+    },
+    {
+      "hash": "e60a8f6a",
+      "path": "/page/e60a8f6a",
+      "title": "Quis nostrud exercitation ullamco",
+      "category": "fc317b"
+    },
+    {
+      "hash": "7caa6b2a",
+      "path": "/page/7caa6b2a",
+      "title": "Laboris nisi ut aliquip",
+      "category": "fc317b"
+    },
+    {
+      "hash": "4e05ed91",
+      "path": "/page/4e05ed91",
+      "title": "Lorem tabula prima",
+      "category": "fc317b"
+    },
+    {
+      "hash": "255f513d",
+      "path": "/page/255f513d",
+      "title": "Ipsum tabula secunda",
+      "category": "fc317b"
+    },
+    {
+      "hash": "b9efa080",
+      "path": "/page/b9efa080",
+      "title": "Dolor tabula tertia",
+      "category": "fc317b"
+    },
+    {
+      "hash": "6bc3e744",
+      "path": "/page/6bc3e744",
+      "title": "Amet tabula quarta",
+      "category": "fc317b"
+    },
+    {
+      "hash": "bfdf1521",
+      "path": "/page/bfdf1521",
+      "title": "Elit tabula quinta",
+      "category": "fc317b"
+    },
+    {
+      "hash": "230022b2",
+      "path": "/page/230022b2",
+      "title": "Tempor tabula sexta",
+      "category": "fc317b"
+    }
+  ]
+}

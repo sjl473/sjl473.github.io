@@ -1,0 +1,28 @@
+type LoremCardProps = {
+  title: string
+  description: string
+  tags: string[]
+  onArchive?: () => void
+}
+
+export function LoremCard({ title, description, tags, onArchive }: LoremCardProps) {
+  const [expanded, setExpanded] = React.useState(false)
+
+  return (
+    <article className={expanded ? 'lorem-card expanded' : 'lorem-card'}>
+      <header>
+        <h2>{title}</h2>
+        <button type="button" onClick={() => setExpanded((value) => !value)}>
+          {expanded ? 'Lorem' : 'Ipsum'}
+        </button>
+      </header>
+      <p>{description}</p>
+      {expanded && (
+        <footer>
+          {tags.map((tag) => <span key={tag}>{tag}</span>)}
+          {onArchive && <button onClick={onArchive}>Dolor</button>}
+        </footer>
+      )}
+    </article>
+  )
+}
