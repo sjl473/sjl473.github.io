@@ -1,2 +1,2 @@
-compile erro
+Compilation error
 A blank line is required after the table (at line 197)
