@@ -1,0 +1,17 @@
+Citations and reference links
+Markdown was originally created by John Gruber in 2004. Today, technical writers often work with the CommonMark specification and GitHub Flavored Markdown rather than relying on implementation-specific behavior.
+This page uses real documents as citations and destinations. Select a superscript number to jump to its note, then use the return arrow to come back to the exact reference.
+Reusable reference links
+A full reference can use different visible text and a destination label. For example, the current GFM specification defines the extensions used by GitHub, while the CommonMark specification defines the core Markdown syntax.
+Collapsed references reuse their visible text as the label: CommonMark. Shortcut references go one step further, so writing GitHub Flavored Markdown is enough when the matching definition exists.
+The definitions live at the bottom of this file. They can be maintained once and reused throughout the article instead of repeating long URLs in every paragraph.
+Footnotes for source material
+The original Markdown website describes both the syntax and the first Perl implementation. CommonMark was later created to provide an unambiguous specification and a reference implementation.
+A footnote can also contain more than one paragraph and its own reference links. The GFM note at the bottom of this page demonstrates both features.
+Reference definitions and footnote definitions do not appear where they are written. Reference definitions provide destinations, while referenced footnotes are collected into a list at the end of the article.
+A practical citation paragraph
+When documenting a rendering pipeline, cite the CommonMark specification for core parsing rules and GitHub Flavored Markdown for tables, task lists, strikethrough, and other GitHub extensions. If the original Markdown behavior matters, cite Gruber's documentation as well.
+John Gruber, Markdown: Syntax, and the original Markdown project. This note is referenced more than once, so each reference has its own return link.
+CommonMark is a strongly defined, highly compatible specification of Markdown. The specification includes examples that can be used to test parsers consistently.
+The GitHub Flavored Markdown specification is based on CommonMark and documents GitHub's extensions.
+This second paragraph belongs to the same footnote. It links back to the CommonMark specification using a reference definition shared with the article body.

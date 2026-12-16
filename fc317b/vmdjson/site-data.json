@@ -526,6 +526,35 @@
           ],
           "folderPath": "compositions",
           "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/compositions/blockquotes-and-references.md"
+        },
+        {
+          "title": "Citations and reference links",
+          "type": "page",
+          "path": "/page/8dacfcc7",
+          "hash": "8dacfcc7",
+          "mdPath": "dev/content/vmd-examples/compositions/citations-and-reference-links.md",
+          "tsxPath": "app/page/8dacfcc7/page.tsx",
+          "codeFiles": [],
+          "images": [],
+          "tags": [
+            "VMD",
+            "GFM",
+            "Footnotes",
+            "Reference Links",
+            "Citations"
+          ],
+          "children": [],
+          "category": "fc317b",
+          "createdAt": "2026-12-16",
+          "lastUpdatedAt": "2026-12-16",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions",
+          "editUrl": "https://github.com/sjl473/v0plex-markdown/edit/main/content/vmd-examples/compositions/citations-and-reference-links.md"
         }
       ]
     },
@@ -1307,6 +1336,10 @@
         "path": "/page/50d05000"
       },
       {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7"
+      },
+      {
         "title": "Ut enim ad minim veniam",
         "path": "/page/157a5dfa"
       },
@@ -1523,6 +1556,30 @@
       {
         "title": "Dolore magna aliqua enim",
         "path": "/page/50d05000"
+      }
+    ],
+    "GFM": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7"
+      }
+    ],
+    "Footnotes": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7"
+      }
+    ],
+    "Reference Links": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7"
+      }
+    ],
+    "Citations": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7"
       }
     ],
     "Mermaid": [
@@ -1977,6 +2034,20 @@
         "folderPath": "compositions"
       },
       {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7",
+        "category": "fc317b",
+        "createdAt": "2026-12-16",
+        "lastUpdatedAt": "2026-12-16",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      },
+      {
         "title": "Ut enim ad minim veniam",
         "path": "/page/157a5dfa",
         "category": "fc317b",
@@ -2576,6 +2647,70 @@
         "category": "fc317b",
         "createdAt": "2026-12-07",
         "lastUpdatedAt": "2026-12-07",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "GFM": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7",
+        "category": "fc317b",
+        "createdAt": "2026-12-16",
+        "lastUpdatedAt": "2026-12-16",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Footnotes": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7",
+        "category": "fc317b",
+        "createdAt": "2026-12-16",
+        "lastUpdatedAt": "2026-12-16",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Reference Links": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7",
+        "category": "fc317b",
+        "createdAt": "2026-12-16",
+        "lastUpdatedAt": "2026-12-16",
+        "author": [
+          {
+            "name": "sjl473",
+            "email": "sjl473@outlook.com"
+          }
+        ],
+        "folderPath": "compositions"
+      }
+    ],
+    "Citations": [
+      {
+        "title": "Citations and reference links",
+        "path": "/page/8dacfcc7",
+        "category": "fc317b",
+        "createdAt": "2026-12-16",
+        "lastUpdatedAt": "2026-12-16",
         "author": [
           {
             "name": "sjl473",
@@ -3182,6 +3317,26 @@
           "folderPath": "compositions"
         },
         {
+          "title": "Citations and reference links",
+          "path": "/page/8dacfcc7",
+          "tags": [
+            "VMD",
+            "GFM",
+            "Footnotes",
+            "Reference Links",
+            "Citations"
+          ],
+          "createdAt": "2026-12-16",
+          "lastUpdatedAt": "2026-12-16",
+          "author": [
+            {
+              "name": "sjl473",
+              "email": "sjl473@outlook.com"
+            }
+          ],
+          "folderPath": "compositions"
+        },
+        {
           "title": "Ut enim ad minim veniam",
           "path": "/page/157a5dfa",
           "tags": [
@@ -3411,6 +3566,12 @@
       "hash": "50d05000",
       "path": "/page/50d05000",
       "title": "Dolore magna aliqua enim",
+      "category": "fc317b"
+    },
+    {
+      "hash": "8dacfcc7",
+      "path": "/page/8dacfcc7",
+      "title": "Citations and reference links",
       "category": "fc317b"
     },
     {
