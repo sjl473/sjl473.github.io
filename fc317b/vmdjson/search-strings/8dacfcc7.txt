@@ -1,6 +1,6 @@
 Citations and reference links
 Markdown was originally created by John Gruber in 2004. Today, technical writers often work with the CommonMark specification and GitHub Flavored Markdown rather than relying on implementation-specific behavior.
-This page uses real documents as citations and destinations. Select a superscript number to jump to its note, then use the return arrow to come back to the exact reference.
+This page uses real documents as citations and destinations. Select a bracketed reference number to jump to its note, then use the return arrow to come back to the exact reference.
 Reusable reference links
 A full reference can use different visible text and a destination label. For example, the current GFM specification defines the extensions used by GitHub, while the CommonMark specification defines the core Markdown syntax.
 Collapsed references reuse their visible text as the label: CommonMark. Shortcut references go one step further, so writing GitHub Flavored Markdown is enough when the matching definition exists.
