@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 144" role="img" aria-labelledby="title">
+  <title id="title">v0plex</title>
+  <g>
+    <rect x="16" y="16" width="112" height="112" rx="20" fill="#161616"/>
+    <rect x="28" y="42" width="44" height="68" rx="7" fill="#0f62fe"/>
+    <rect x="56" y="26" width="34" height="58" rx="6" fill="#33b1ff"/>
+    <rect x="75" y="64" width="47" height="46" rx="7" fill="#8a3ffc"/>
+    <rect x="91" y="36" width="25" height="38" rx="5" fill="#4589ff"/>
+    <rect x="40" y="54" width="12" height="28" rx="3" fill="#f4f4f4"/>
+  </g>
+  <text x="158" y="86" fill="#f4f4f4" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">v0plex</text>
+  <text x="161" y="112" fill="#8d8d8d" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.5">MARKDOWN DOCUMENTATION</text>
+</svg>

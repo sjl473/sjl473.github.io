@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>v0plex</title>
   <rect width="64" height="64" rx="12" fill="#161616"/>
-  <path d="M10 15h13l9 27 9-27h13L38 51H26L10 15Z" fill="#f4f4f4"/>
-  <circle cx="49" cy="47" r="5" fill="#0f62fe"/>
+  <rect x="10" y="19" width="20" height="32" rx="4" fill="#0f62fe"/>
+  <rect x="23" y="11" width="16" height="27" rx="3" fill="#33b1ff"/>
+  <rect x="32" y="30" width="22" height="22" rx="4" fill="#8a3ffc"/>
+  <rect x="39" y="16" width="12" height="19" rx="3" fill="#4589ff"/>
+  <rect x="16" y="25" width="6" height="13" rx="2" fill="#f4f4f4"/>
 </svg>
